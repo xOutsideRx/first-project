@@ -48,3 +48,17 @@ body {
     left: 120px;
     z-index: 1;
 }
+
+.cloud-3 {
+    position: absolute;
+    top: 10px;
+    left: 120px;
+    z-index: 1;
+}
+
+.cloud-4 {
+    position: absolute;
+    top: 10px;
+    left: 120px;
+    z-index: 1;
+}
